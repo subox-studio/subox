@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0f1c">
+
+<!-- Primary SEO -->
+<title>サブスク管理アプリ Subox（サボックス）｜無料で料金・更新日を一元管理</title>
+<meta name="description" content="無料のサブスク管理アプリSubox（サボックス）。Netflixなどの料金・更新日をまとめて管理し、解約で節約できた額や年間レポートも確認できます。登録不要ですぐに試せます。">
+<meta name="keywords" content="サブスクリプション管理,サブスク管理アプリ,定額課金,支出管理,家計簿,更新日通知,タスク管理,Subox">
+<meta name="author" content="Subox">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="canonical" href="https://subox-studio.github.io/subox/">
+<link rel="alternate" hreflang="ja" href="https://subox-studio.github.io/subox/">
+<link rel="alternate" hreflang="x-default" href="https://subox-studio.github.io/subox/">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Subox">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://subox-studio.github.io/subox/">
+<meta property="og:title" content="Subox（サボックス）— サブスクリプション管理アプリ">
+<meta property="og:description" content="サブスクの料金・更新日をまとめて管理。AIヘルススコア・節約ポテンシャル分析、カレンダー・タスク管理・通知・メモ帳・多通貨対応。登録不要ですぐに試せます。">
+<meta property="og:image" content="https://subox-studio.github.io/subox/og-image.png">
+<meta property="og:image:secure_url" content="https://subox-studio.github.io/subox/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Subox — サブスクの料金・更新日をまとめてかんたん管理。AIヘルススコア・更新日通知・カレンダー・タスク管理・多通貨対応。">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Subox（サボックス）— サブスクリプション管理アプリ">
+<meta name="twitter:description" content="サブスクの料金・更新日をまとめて管理。AIヘルススコア・節約ポテンシャル分析、カレンダー・タスク管理・通知・メモ帳・多通貨対応。登録不要ですぐに試せます。">
+<meta name="twitter:image" content="https://subox-studio.github.io/subox/og-image.png">
+<meta name="twitter:image:alt" content="Subox — サブスクの料金・更新日をまとめてかんたん管理。AIヘルススコア・更新日通知・カレンダー・タスク管理・多通貨対応。">
+
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+
+<!-- PWA / installability signals (matches "ホーム画面に追加" claim on page) -->
+<meta name="application-name" content="Subox">
+<meta name="apple-mobile-web-app-title" content="Subox">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<!-- Structured data -->
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@type": "WebSite", "name": "Subox", "alternateName": ["サボックス", "Subox サブスク管理"], "url": "https://subox-studio.github.io/subox/", "inLanguage": "ja" }
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Subox",
+  "alternateName": "サボックス",
+  "url": "https://subox-studio.github.io/subox/",
+  "description": "サブスクリプション（定額課金サービス）の料金・更新日をまとめて管理できるアプリ。AIによるヘルススコア診断・節約ポテンシャル分析・改善提案、カレンダー、タスク管理、通知、メモ帳、多通貨対応。",
+  "applicationCategory": "FinanceApplication",
+  "featureList": ["料金・更新日の一元管理", "更新日の通知", "解約・停止で節約できた額の累計", "年間レポートのPDF書き出し", "多通貨対応"],
+  "operatingSystem": "Any",
+  "inLanguage": "ja",
+  "image": "https://subox-studio.github.io/subox/og-image.png",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
+  "publisher": { "@type": "Organization", "name": "Subox", "url": "https://subox-studio.github.io/subox/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Subox",
+  "alternateName": "サボックス",
+  "url": "https://subox-studio.github.io/subox/",
+  "logo": "https://subox-studio.github.io/subox/icon-192.png",
+  "email": "subox.studio@gmail.com",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "subox.studio@gmail.com",
+    "contactType": "customer support",
+    "areaServed": "JP",
+    "availableLanguage": ["Japanese"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "ゲストモードとデモモードの違いは？",
+      "acceptedAnswer": { "@type": "Answer", "text": "ゲストモードは登録不要ですぐに使い始められ、データはこの端末にのみ保存されます。デモモードはサンプルデータで機能を試せるモードで、変更は保存されますが公開はされません。" } },
+    { "@type": "Question", "name": "価格改定の通知はどう機能しますか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "登録中のサービスで公式価格が変わったことを検出すると通知でお知らせします。設定の「価格改定を自動更新」をオンにすると、確認なしで登録価格が自動的に最新価格へ反映されます。オフの場合は通知から内容を確認してから反映するか選べます。" } },
+    { "@type": "Question", "name": "バックアップと復元はどう使いますか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "設定の「バックアップをダウンロード」で、登録中のデータをJSONファイルとして書き出せます。機種変更時などは「バックアップから復元」で以前のJSONファイルを読み込むと元に戻せます。" } },
+    { "@type": "Question", "name": "海外サービスの料金はどう円換算されますか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "円以外の通貨で登録したサブスクは、設定の為替レートを使って円換算されます。レートは自動取得されますが、手入力した値がある場合はそちらが優先されます。" } },
+    { "@type": "Question", "name": "サービスを一時停止したい場合は？",
+      "acceptedAnswer": { "@type": "Answer", "text": "ホームのサービスカード内にあるスイッチで「有効／停止中」を切り替えられます。停止中のサービスは合計金額の計算から除外されます。" } },
+    { "@type": "Question", "name": "利用は無料ですか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "無料ではじめられます。ゲストモードなら登録不要で、クレジットカードの登録も必要ありません。" } },
+    { "@type": "Question", "name": "どんなサブスクを管理できますか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "Netflixなどの動画配信、Spotifyなどの音楽配信、ChatGPT Plusのようなサービスをはじめ、人気サービスから選ぶか手入力で登録でき、料金と更新日をまとめて管理できます。" } },
+    { "@type": "Question", "name": "スマホでも使えますか？",
+      "acceptedAnswer": { "@type": "Answer", "text": "ブラウザで使えるほか、ホーム画面に追加すればアプリのようにアイコンをタップするだけで起動できます。" } }
+  ]
+}
+</script>
+
+<style>
+:root{color-scheme:light dark;--bg:#fff;--tile:#f5f5f7;--ink:#1d1d1f;--sub:#6e6e73;--line:#d2d2d7;--blue:#0071e3;--link:#0066cc;--save:#0a7d45}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000;--tile:#161617;--ink:#f5f5f7;--sub:#a1a1a6;--line:#38383a;--link:#2997ff;--save:#30d158}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#000;--tile:#161617;--ink:#f5f5f7;--sub:#a1a1a6;--line:#38383a;--link:#2997ff;--save:#30d158}:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Zen Kaku Gothic New",sans-serif;line-height:1.7}
+a{color:var(--link);text-decoration:none}:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.wrap{max-width:1020px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:10;max-width:none;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 20px;padding:12px max(22px,calc((100% - 976px)/2));background:color-mix(in srgb,var(--bg) 75%,transparent);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+.logo{font-size:19px;font-weight:700;color:var(--ink)}
+nav{display:flex;gap:22px;font-size:12px;overflow-x:auto;white-space:nowrap;max-width:100%}nav a{color:var(--ink)}
+section,[id]{scroll-margin-top:90px}
+.hero{text-align:center;padding-top:96px;padding-bottom:112px}
+h1,h2{font-weight:700;letter-spacing:-.01em;word-break:auto-phrase;text-wrap:balance}
+h1{font-size:clamp(36px,7vw,72px);line-height:1.2}
+h2{font-size:clamp(28px,4.8vw,48px);line-height:1.3;text-align:center;margin-bottom:48px}
+p,dd,small{color:var(--sub)}.hero p{font-size:clamp(17px,2.2vw,21px);max-width:32em;margin:24px auto 0}
+.btns{display:flex;justify-content:center;align-items:center;gap:28px;flex-wrap:wrap;margin:32px 0 14px}
+.btn{display:inline-block;padding:11px 24px;border-radius:980px;background:var(--blue);color:#fff;font-size:17px}
+.ghost{background:none;color:var(--link);padding:0}.ghost::after{content:" ›"}
+.demo{max-width:620px;margin:72px auto 0;background:var(--tile);border-radius:28px;padding:36px clamp(20px,5vw,44px);text-align:left}
+.demo h3{font-size:24px}
+.demo label{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.demo label span:first-of-type{flex:1;font-weight:600}
+.demo input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:var(--blue)}
+.demo input:not(:checked)~span{color:var(--sub);text-decoration:line-through}
+.totals{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-top:24px;font-variant-numeric:tabular-nums}
+.totals b{display:block;font-size:clamp(30px,6vw,44px);line-height:1.2}.saved b{color:var(--save)}
+section{padding:112px 0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.two>div,dl div,ol li{background:var(--tile);border-radius:24px}
+.two>div{padding:56px 32px;text-align:center}.two h2{font-size:28px;margin-bottom:14px}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+dl div{padding:32px 28px}dt{font-size:21px;font-weight:700;margin-bottom:8px}dd{font-size:15px}
+ol{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+ol li{counter-increment:s;padding:32px 28px;font-size:21px;font-weight:700}ol li p{font-size:15px;font-weight:400;margin-top:8px}
+ol li::before{content:counter(s);display:block;font-size:48px;color:var(--sub);line-height:1.3}
+#faq .wrap,#contact .wrap{max-width:760px}
+details{border-bottom:1px solid var(--line);padding:22px 0}summary{cursor:pointer;font-weight:600;font-size:17px}details p{margin-top:12px}
+#contact{text-align:center;background:var(--tile)}main>section:last-child{text-align:center}
+footer{background:var(--tile);border-top:1px solid var(--line);padding:24px 0;font-size:12px;color:var(--sub)}
+@media(max-width:600px){section{padding:72px 0}.hero{padding-top:56px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* 背景アニメーション：ゆっくり漂う青いグロー */
+body::before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;opacity:.6;
+background:radial-gradient(38% 34% at 20% 24%,rgba(0,113,227,.26),transparent 70%),radial-gradient(34% 30% at 80% 18%,rgba(120,160,255,.24),transparent 70%),radial-gradient(40% 34% at 62% 82%,rgba(62,118,255,.2),transparent 70%)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) body::before{opacity:1}}
+:root[data-theme=dark] body::before{opacity:1}
+@media(prefers-reduced-motion:no-preference){
+body::before{animation:drift 26s ease-in-out infinite alternate;will-change:transform}
+@keyframes drift{0%{transform:translate3d(-3%,2%,0) scale(1)}50%{transform:translate3d(3%,-3%,0) rotate(5deg) scale(1.07)}100%{transform:translate3d(-1%,4%,0) rotate(-4deg) scale(1.03)}}
+}
+/* 追加アニメーション：スマホ画面・ロゴ */
+@media(prefers-reduced-motion:no-preference){
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes rowin{from{opacity:0;transform:translateX(-22px)}}
+@keyframes pop{from{opacity:0;transform:scale(.4) rotate(-20deg)}}
+.hero>.phone{animation:float 6s 1.6s ease-in-out infinite}
+@keyframes blurin{from{opacity:0;filter:blur(10px);transform:translateY(24px)}}
+@keyframes sheen{to{background-position:100% 0}}
+.hero>div>h1{color:transparent;-webkit-background-clip:text;background-clip:text;background-image:linear-gradient(100deg,var(--ink) 40%,#0071e3 47%,#6aa0ff 50%,#0071e3 53%,var(--ink) 60%);background-size:250% 100%;background-position:0 0;animation:blurin 1.1s cubic-bezier(.2,.7,.2,1) backwards,sheen 2.6s 1.1s ease-in-out}
+.hero>div>p{animation:blurin 1.1s .2s cubic-bezier(.2,.7,.2,1) backwards}
+.hero .phone i{animation:rowin .6s cubic-bezier(.2,.7,.2,1) backwards}
+.hero .phone i:nth-of-type(1){animation-delay:.9s}.hero .phone i:nth-of-type(2){animation-delay:1.05s}.hero .phone i:nth-of-type(3){animation-delay:1.2s}
+.hero .phone em{animation:pop .55s cubic-bezier(.3,1.6,.5,1) backwards}
+.hero .phone i:nth-of-type(1) em{animation-delay:1.15s}.hero .phone i:nth-of-type(2) em{animation-delay:1.3s}.hero .phone i:nth-of-type(3) em{animation-delay:1.45s}
+.logo img{transition:transform .6s cubic-bezier(.3,1.4,.5,1)}.logo:hover img{transform:rotate(180deg)}
+}
+/* 画面紹介：表示されたら動き出す（JSが .arm → .play を付与） */
+@media(prefers-reduced-motion:no-preference){
+.shots figure:nth-child(2){--d:.18s}.shots figure:nth-child(3){--d:.36s}
+.shots.arm .bars span{transform:scaleX(0);transform-origin:left}
+.shots.arm .phone i{opacity:0;transform:translateX(-18px)}
+.shots.arm .cal .on{opacity:0;transform:scale(.3)}
+.shots.play .bars span,.shots.play .phone i,.shots.play .cal .on{opacity:1;transform:none;transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .5s}
+.shots.play .bars span:nth-child(1){transition-delay:.3s}.shots.play .bars span:nth-child(2){transition-delay:.45s}.shots.play .bars span:nth-child(3){transition-delay:.6s}
+.shots.play .phone i:nth-of-type(1){transition-delay:calc(var(--d,0s) + .7s)}.shots.play .phone i:nth-of-type(2){transition-delay:calc(var(--d,0s) + .85s)}.shots.play .phone i:nth-of-type(3){transition-delay:calc(var(--d,0s) + 1s)}
+.shots.play .cal .on{transition:transform .6s cubic-bezier(.3,1.7,.5,1),opacity .4s}
+.shots.play .cal .on:nth-of-type(1){transition-delay:.4s}.shots.play .cal .on:nth-of-type(2){transition-delay:.6s}.shots.play .cal .on:nth-of-type(3){transition-delay:.8s}
+}
+/* 特長カードのイラスト：カードが表示されたら描画される */
+@media(prefers-reduced-motion:no-preference){
+@keyframes grow{from{opacity:0;transform:scaleY(0)}}
+@keyframes growx{from{opacity:0;transform:scaleX(0)}}
+@keyframes drop{from{opacity:0;transform:translateY(16px)}}
+@keyframes tile{from{opacity:0;transform:scale(.5)}}
+.art rect{transform-box:fill-box}
+.rv.in .a-bars rect{transform-origin:bottom;animation:grow .7s cubic-bezier(.2,.8,.2,1) backwards}
+.rv.in .a-bars rect:nth-child(1){animation-delay:.25s}.rv.in .a-bars rect:nth-child(2){animation-delay:.37s}.rv.in .a-bars rect:nth-child(3){animation-delay:.49s}.rv.in .a-bars rect:nth-child(4){animation-delay:.61s}.rv.in .a-bars rect:nth-child(5){animation-delay:.73s}.rv.in .a-bars rect:nth-child(6){animation-delay:.85s}
+.rv.in .a-doc>rect{animation:drop .7s cubic-bezier(.2,.8,.2,1) .2s backwards}
+.rv.in .a-doc g rect{animation:tile .5s cubic-bezier(.3,1.5,.5,1) backwards}
+.rv.in .a-doc g rect:nth-child(1){transform-origin:left;animation:growx .5s cubic-bezier(.2,.8,.2,1) .6s backwards}
+.rv.in .a-doc g rect:nth-child(2){animation-delay:.75s}.rv.in .a-doc g rect:nth-child(3){animation-delay:.85s}
+.rv.in .a-doc g rect:nth-child(n+4):nth-child(-n+7){transform-origin:bottom;animation:grow .6s cubic-bezier(.2,.8,.2,1) backwards}
+.rv.in .a-doc g rect:nth-child(4){animation-delay:1s}.rv.in .a-doc g rect:nth-child(5){animation-delay:1.1s}.rv.in .a-doc g rect:nth-child(6){animation-delay:1.2s}.rv.in .a-doc g rect:nth-child(7){animation-delay:1.3s}
+.rv.in .a-doc g rect:nth-child(8){transform-origin:left;animation:growx .5s cubic-bezier(.2,.8,.2,1) 1.45s backwards}
+}
+
+@media(prefers-reduced-motion:no-preference){
+@keyframes up{from{opacity:0;transform:translateY(28px)}}
+.hero>div>*{animation:up .9s cubic-bezier(.2,.7,.2,1) backwards}
+.hero>div>:nth-child(2){animation-delay:.12s}.hero>div>:nth-child(3){animation-delay:.24s}.hero>div>:nth-child(4){animation-delay:.34s}
+.hero>.demo{animation:up 1s .45s cubic-bezier(.2,.7,.2,1) backwards}
+.rv{opacity:0;transform:translateY(40px) scale(.98);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.btn{transition:transform .2s}.btn:hover{transform:scale(1.04)}
+details[open] p{animation:up .4s}
+}
+
+.logo img{vertical-align:-5px;margin-right:6px;border-radius:6px}
+.phone{width:min(280px,82%);margin:64px auto 0;padding:10px;border-radius:44px;background:#1d1d1f;border:1px solid #555;box-shadow:0 40px 70px -30px rgba(0,0,0,.45);text-align:left}
+.phone>div{border-radius:35px;background:var(--bg);padding:42px 16px 28px}
+.phone u{display:block;text-decoration:none;text-align:center;font-size:12px;color:var(--sub)}
+.phone strong{display:block;text-align:center;font-size:36px}
+.phone i{display:flex;align-items:center;gap:10px;margin-top:12px;padding:12px;border-radius:14px;background:var(--tile);font-style:normal;font-size:13px}
+.phone em{display:grid;place-items:center;width:28px;height:28px;border-radius:8px;color:#fff;font-style:normal;font-weight:700}
+.phone b.nb{display:flex;align-items:center;gap:8px}.phone b.nb em{width:22px;height:22px;border-radius:6px}.phone b.nb em svg{width:12px!important;height:12px!important}
+.phone em.ic svg{display:block;width:16px;height:16px}.phone em.nf svg{width:15px;height:15px}.phone em.sp svg{width:20px;height:20px}
+.phone b{margin-left:auto}
+.art{display:block;width:100%;max-width:240px;margin:0 auto 24px}
+
+#loader{position:fixed;inset:0;z-index:100;display:grid;place-content:center;justify-items:center;gap:18px;background:var(--bg);transition:opacity .4s,visibility .4s;animation:bye .4s 4s forwards}
+#loader b{font-size:32px}#loader b span{color:var(--blue)}
+#loader i{width:30px;height:30px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--blue);animation:spin .8s linear infinite}
+#loader.done{opacity:0;visibility:hidden}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes bye{to{opacity:0;visibility:hidden}}
+.ico{display:block;width:34px;height:34px;color:var(--blue);margin-bottom:14px}.ico.big{width:48px;height:48px;margin:0 auto 14px}
+.shots{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:24px}
+.shots figure{flex:1 0 260px;scroll-snap-align:center}.shots .phone{margin-top:0;width:260px;box-shadow:none}.shots .phone>div{min-height:440px}
+figcaption{text-align:center;margin-top:16px;font-weight:700}
+.bars{margin:20px 0}.bars span{display:block;height:12px;border-radius:6px;margin-top:8px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin:20px 0;font-size:11px;text-align:center}
+.cal span{padding:5px 0;border-radius:8px}.cal .on{background:var(--blue);color:#fff;font-weight:700}
+.tbtn{border:1px solid var(--line);background:var(--tile);color:var(--ink);width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:16px}
+header .tbtn{margin-left:auto}
+nav a.now{color:var(--link);font-weight:700;border-bottom:2px solid}
+#top{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:46px;height:46px;z-index:20;opacity:0;visibility:hidden;transition:.3s}
+#top.show{opacity:1;visibility:visible}
+.add{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.add input,.add button{font:inherit;font-size:16px;padding:9px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-width:0}
+.add input{flex:1 1 130px}.add button{background:var(--blue);border-color:var(--blue);color:#fff;cursor:pointer}
+.ten{margin-top:12px}
+html{-webkit-text-size-adjust:100%}body{overflow-wrap:anywhere}
+a,button,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+@media(max-width:700px){
+header{padding:calc(8px + env(safe-area-inset-top,0px)) 16px 0}
+nav{order:3;width:100%;gap:4px;font-size:13px;scrollbar-width:none}nav a{padding:12px 10px}
+.tbtn{width:44px;height:44px}
+.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{padding:56px 0}.hero{padding-top:40px;padding-bottom:64px}
+section,[id]{scroll-margin-top:120px}
+h1{font-size:clamp(30px,9vw,42px)}h2{font-size:clamp(24px,7vw,32px);margin-bottom:28px}
+.btns{flex-direction:column;gap:8px}.btn{width:100%;text-align:center;padding:14px}.ghost{padding:12px}
+.demo{margin-top:40px;padding:24px 18px;border-radius:22px}.demo label{min-height:56px;font-size:14px;gap:10px}
+.add input{flex-basis:100%}.add button{width:100%;min-height:46px}
+.phone{margin-top:40px}
+.two>div{padding:36px 20px}dl div,ol li{padding:22px 20px}
+.shots{gap:16px}.shots figure{flex-basis:78%}.shots .phone{width:100%;max-width:260px}
+summary{padding:4px 0}footer{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+}
+.add{gap:10px}.add input,.add button{height:50px;border-radius:12px}
+.add input{padding:0 16px}.add input::placeholder{color:var(--sub)}
+.add input:focus{border-color:var(--blue);outline:2px solid var(--blue);outline-offset:0}
+.add button{min-width:88px;font-weight:700}
+.totals{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.totals>div{background:var(--bg);border-radius:14px;padding:14px 8px;text-align:center;min-width:0;font-size:13px}
+.totals b{font-size:clamp(20px,6.4vw,36px);white-space:nowrap}
+.tb{display:flex;gap:8px}.tb .tbtn{font-size:12px;font-weight:700}
+.dctl{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 2px}
+.dctl button{font:inherit;font-size:13px;padding:5px 14px;border-radius:980px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.dctl button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.share{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:16px 0 4px;background:var(--line)}
+.share span{flex:0 1 0;min-width:0;transition:flex-grow .6s cubic-bezier(.2,.7,.2,1)}
+.demo label::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c,var(--blue));flex:none;margin-right:8px}
+</style>
+<noscript><style>#loader{display:none}</style></noscript>
+<script>try{var t=localStorage.getItem("subox_theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<div id="loader" role="status" aria-label="読み込み中"><b>Subox<span>.</span></b><i></i></div>
+<header class="wrap"><a class="logo" href="#"><img src="icon-192.png" alt="" width="24" height="24" onerror="this.remove()">Subox<span>.</span></a>
+<span class="tb"><button type="button" id="theme" class="tbtn" aria-label="ダークとライトを切り替える">◐</button><button type="button" id="lang" class="tbtn" aria-label="Language">EN</button></span>
+<nav><a href="#features">機能</a><a href="#ai">AI分析</a><a href="#steps">使い方</a><a href="#faq">よくある質問</a><a href="#contact">お問い合わせ</a><a href="https://subox-studio.github.io/subox.app/login">ログイン</a></nav></header>
+<main>
+<div class="wrap hero">
+<div><h1>サブスクの料金と更新日を、まとめてかんたん管理。</h1>
+<p>Netflix・Spotifyなどのサブスクリプションを一元管理。払いすぎ・使い忘れの見直しもサポートします。</p>
+<div class="btns"><a class="btn" href="https://subox-studio.github.io/subox.app/signup">無料ではじめる</a><a class="btn ghost" href="https://subox-studio.github.io/subox.app/demo">ゲストとして試す</a></div>
+<small>登録不要のゲストモードあり。クレジットカード登録も不要です。</small></div>
+<div class="phone" role="img" aria-label="Suboxのホーム画面のイメージ"><div><u>月々の支払い</u><strong>¥5,470</strong><u>年間 ¥65,640</u><i><em class="ic nf" style="background:#000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#E50914" d="m5.398 0 8.348 23.602c2.346.059 4.856.398 4.856.398L10.113 0H5.398zm8.489 0v9.172l4.715 13.33V0h-4.715zM5.398 1.5V24c1.873-.225 2.81-.312 4.715-.398V14.83L5.398 1.5z"/></svg></em>Netflix<b>¥1,490</b></i><i><em class="ic sp" style="background:#000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#1ED760" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></em>Spotify<b>¥980</b></i><i><em class="ic" style="background:#10a37f"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#fff" d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg></em>ChatGPT Plus<b>¥3,000</b></i></div></div>
+<div class="demo"><h3>やめたら、いくら浮く？</h3><small>チェックを外して試せます（料金は表示例です）</small>
+<div class="dctl" data-d><button type="button" id="mo" aria-pressed="false"></button><button type="button" id="yr" aria-pressed="true"></button><button type="button" id="so" aria-pressed="false"></button></div>
+<label><input type="checkbox" checked data-p="1490"><span>Netflix</span><span>¥1,490 / 月</span></label><label><input type="checkbox" checked data-p="980"><span>Spotify</span><span>¥980 / 月</span></label><label><input type="checkbox" checked data-p="3000"><span>ChatGPT Plus</span><span>¥3,000 / 月</span></label>
+<form id="add" class="add"><input id="an" placeholder="サービス名" aria-label="サービス名" required><input id="ap" type="number" min="1" max="1000000" placeholder="月額（円）" aria-label="月額（円）" required><button>追加</button></form>
+<div id="share" class="share" aria-hidden="true"></div>
+<div class="totals" aria-live="polite"><div><span id="pl" data-d>年間の支払い</span><b id="pay">¥65,640</b></div><div class="saved"><span id="sl" data-d>年間で浮く金額</span><b id="save">¥0</b></div></div>
+<p id="ten" class="ten" data-d>チェックを外すと、10年分の節約額も表示します。</p></div>
+</div>
+<section><div class="wrap two">
+<div><svg class="art a-bars" viewBox="0 0 200 100" aria-hidden="true"><rect x="10" y="76" width="22" height="14" rx="5" fill="var(--save)" opacity="0.35"/><rect x="41" y="64" width="22" height="26" rx="5" fill="var(--save)" opacity="0.48"/><rect x="72" y="52" width="22" height="38" rx="5" fill="var(--save)" opacity="0.61"/><rect x="103" y="38" width="22" height="52" rx="5" fill="var(--save)" opacity="0.74"/><rect x="134" y="24" width="22" height="66" rx="5" fill="var(--save)" opacity="0.87"/><rect x="165" y="8" width="22" height="82" rx="5" fill="var(--save)" opacity="1.0"/></svg><h2>節約できた額が、積み上がる</h2><p>解約・停止したサービスは、請求日を過ぎるたびに節約額として累計します。やめた効果を金額で確認できます。</p></div>
+<div><svg class="art a-doc" viewBox="0 0 200 100" aria-hidden="true"><rect x="64" y="2" width="72" height="96" rx="6" fill="var(--bg)" stroke="var(--line)"/><g fill="var(--blue)"><rect x="74" y="13" width="34" height="6" rx="3"/><rect x="74" y="26" width="24" height="16" rx="3" opacity=".25"/><rect x="102" y="26" width="24" height="16" rx="3" opacity=".25"/><rect x="76" y="62" width="8" height="14"/><rect x="90" y="54" width="8" height="22"/><rect x="104" y="66" width="8" height="10"/><rect x="118" y="50" width="8" height="26"/><rect x="74" y="84" width="52" height="4" rx="2" opacity=".25"/></g></svg><h2>1年分を、1枚のレポートに</h2><p>分析の内容と今後12ヶ月の支払い見通しを、A4 1枚のPDFにまとめて書き出せます。</p></div>
+</div></section>
+<section id="screens"><div class="wrap"><h2>画面をのぞいてみる</h2><div class="shots"><figure><div class="phone" role="img" aria-label="分析の画面イメージ"><div><u>ヘルススコア</u><strong>92</strong><u>/ 100点</u><div class="bars"><span style="width:100%;background:#0f766e"></span><span style="width:50%;background:#c4121a"></span><span style="width:33%;background:#158a43"></span></div><i><em class="ic" style="background:#10a37f"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#fff" d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg></em>ChatGPT Plus<b>¥3,000</b></i><i><em class="ic nf" style="background:#000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#E50914" d="m5.398 0 8.348 23.602c2.346.059 4.856.398 4.856.398L10.113 0H5.398zm8.489 0v9.172l4.715 13.33V0h-4.715zM5.398 1.5V24c1.873-.225 2.81-.312 4.715-.398V14.83L5.398 1.5z"/></svg></em>Netflix<b>¥1,490</b></i><i><em class="ic sp" style="background:#000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#1ED760" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></em>Spotify<b>¥980</b></i></div></div><figcaption>分析</figcaption></figure><figure><div class="phone" role="img" aria-label="カレンダーの画面イメージ"><div><u>支払いカレンダー</u><div class="cal"><span>1</span><span>2</span><span>3</span><span>4</span><span class=on>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span class=on>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span class=on>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span></div><i>次の支払い<b class="nb"><em class="ic nf" style="background:#000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#E50914" d="m5.398 0 8.348 23.602c2.346.059 4.856.398 4.856.398L10.113 0H5.398zm8.489 0v9.172l4.715 13.33V0h-4.715zM5.398 1.5V24c1.873-.225 2.81-.312 4.715-.398V14.83L5.398 1.5z"/></svg></em>Netflix</b></i></div></div><figcaption>カレンダー</figcaption></figure><figure><div class="phone" role="img" aria-label="通知の画面イメージ"><div><u>お知らせ</u><i><em class="ic nf" style="background:#000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#E50914" d="m5.398 0 8.348 23.602c2.346.059 4.856.398 4.856.398L10.113 0H5.398zm8.489 0v9.172l4.715 13.33V0h-4.715zM5.398 1.5V24c1.873-.225 2.81-.312 4.715-.398V14.83L5.398 1.5z"/></svg></em>Netflixの更新<b>4日後</b></i><i><em class="ic sp" style="background:#000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#1ED760" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></em>Spotifyの更新<b>11日後</b></i><i>解約タスク<b>期限間近</b></i></div></div><figcaption>通知</figcaption></figure></div></div></section>
+<section id="ai"><div class="wrap"><h2>払いすぎと使い忘れを、AIが見つけて教えてくれる。</h2>
+<dl><div><dt><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>ヘルススコア</dt><dd>低利用サービスやカテゴリの重複、価格差などから、管理の健全度を100点満点でスコア化します。</dd></div>
+<div><dt><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM8 7l4 5 4-5M12 12v6M9 13h6M9 16h6"/></svg>節約ポテンシャル</dt><dd>使っていないサービスや重複契約から、月あたりの見直し余地を金額で示します。</dd></div>
+<div><dt><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3 11v2h6v-2a6 6 0 00-3-11z"/></svg>改善提案</dt><dd>次に取るべきアクションを、具体的なカードで提案します。</dd></div></dl></div></section>
+<section id="features"><div class="wrap"><h2>サブスク管理に必要な機能を、ひとつに。</h2><dl><div><dt><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg>ホーム</dt><dd>登録サービスの一覧、今月の支払い状況、次回更新日をひと目で確認できます。</dd></div><div><dt><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4a7 7 0 100 14 7 7 0 000-14zM16 16l5 5"/></svg>自動検出</dt><dd>明細ファイル・画像をAIが解析するか、人気サービスから選ぶだけでまとめて登録できます。</dd></div><div><dt><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 17V11a6 6 0 0112 0v6l2 2H4zM10 22h4"/></svg>通知</dt><dd>更新日が近いサブスクや、価格改定、タスクの期限が近づくとお知らせします。</dd></div><div><dt><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 11-8 5M3 3v5h5M12 7v5l3 3"/></svg>履歴</dt><dd>支払履歴と解約履歴を分けて記録。今月・今年・累計の支払額や、解約で削減できた月額もひと目で確認できます。</dd></div><div><dt><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v16H4zM4 10h16M8 3v4M16 3v4"/></svg>カレンダー</dt><dd>支払い日をカレンダー形式で確認。日付ごとの予定もあわせて管理できます。</dd></div><div><dt><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM8 12l3 3 5-6"/></svg>タスク管理</dt><dd>解約手続きなどの「やること」を期限付きで登録し、チェックして完了にできます。</dd></div><div><dt><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18H5zM9 8h6M9 12h6M9 16h4"/></svg>メモ帳</dt><dd>解約手順やちょっとしたメモを、サービスごとに自由に書き留めておけます。</dd></div><div><dt><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18H6zM9 7h6M9 12h.1M15 12h.1M9 17h.1M15 17h.1"/></svg>電卓</dt><dd>割り勘や月額・年額の換算などを、アプリを離れずにその場で計算できます。</dd></div><div><dt><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg>多通貨対応</dt><dd>為替レートを自動取得し、海外サービスの料金も円換算で一覧表示します。</dd></div><div><dt><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>バックアップ</dt><dd>登録データをJSONで書き出し・復元。機種変更のときも安心です。</dd></div><div><dt><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V11M10 21V4M16 21v-7M22 21H2"/></svg>分析グラフ</dt><dd>月別の支払額推移やカテゴリ別の内訳、コスト上位のサービスをグラフでひと目に。</dd></div><div><dt><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2h10v20H7zM12 7v8M9 12l3 3 3-3"/></svg>アプリとしてインストール</dt><dd>ホーム画面に追加すれば、ブラウザを開かずアイコンをタップするだけで起動できます。</dd></div></dl></div></section>
+<section id="steps"><div class="wrap"><h2>3ステップではじめる</h2><ol>
+<li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>サブスクを登録<p>「＋追加」で手入力するか、「自動検出」で明細アップロードや人気サービスからまとめて登録します。</p></li>
+<li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 17V11a6 6 0 0112 0v6l2 2H4zM10 22h4"/></svg>更新日をお知らせ<p>更新日が近づくと「通知」ページと（許可すればブラウザ通知でも）お知らせします。</p></li>
+<li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V11M10 21V4M16 21v-7M22 21H2"/></svg>支出を分析<p>「分析」で月別の推移やカテゴリ別の内訳を確認し、無駄な支出を見直せます。</p></li></ol></div></section>
+<section id="faq"><div class="wrap"><h2>よくある質問</h2><details><summary>ゲストモードとデモモードの違いは？</summary><p>ゲストモードは登録不要ですぐに使い始められ、データはこの端末にのみ保存されます。デモモードはサンプルデータで機能を試せるモードで、変更は保存されますが公開はされません。</p></details><details><summary>価格改定の通知はどう機能しますか？</summary><p>登録中のサービスで公式価格が変わったことを検出すると通知でお知らせします。設定の「価格改定を自動更新」をオンにすると、確認なしで登録価格が自動的に最新価格へ反映されます。オフの場合は通知から内容を確認してから反映するか選べます。</p></details><details><summary>バックアップと復元はどう使いますか？</summary><p>設定の「バックアップをダウンロード」で、登録中のデータをJSONファイルとして書き出せます。機種変更時などは「バックアップから復元」で以前のJSONファイルを読み込むと元に戻せます。</p></details><details><summary>海外サービスの料金はどう円換算されますか？</summary><p>円以外の通貨で登録したサブスクは、設定の為替レートを使って円換算されます。レートは自動取得されますが、手入力した値がある場合はそちらが優先されます。</p></details><details><summary>サービスを一時停止したい場合は？</summary><p>ホームのサービスカード内にあるスイッチで「有効／停止中」を切り替えられます。停止中のサービスは合計金額の計算から除外されます。</p></details><details><summary>利用は無料ですか？</summary><p>無料ではじめられます。ゲストモードなら登録不要で、クレジットカードの登録も必要ありません。</p></details><details><summary>どんなサブスクを管理できますか？</summary><p>Netflixなどの動画配信、Spotifyなどの音楽配信、ChatGPT Plusのようなサービスをはじめ、人気サービスから選ぶか手入力で登録でき、料金と更新日をまとめて管理できます。</p></details><details><summary>スマホでも使えますか？</summary><p>ブラウザで使えるほか、ホーム画面に追加すればアプリのようにアイコンをタップするだけで起動できます。</p></details></div></section>
+<section id="contact"><div class="wrap"><svg class="ico big" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg><h2>お問い合わせ</h2><p>不具合のご報告や機能のご要望などは、メールで承っています。<br><a href="mailto:subox.studio@gmail.com">subox.studio@gmail.com</a></p></div></section>
+<section><div class="wrap"><h2>今日からサブスクの管理をはじめよう</h2><div class="btns"><a class="btn" href="https://subox-studio.github.io/subox.app/signup">無料ではじめる</a><a class="btn ghost" href="https://subox-studio.github.io/subox.app/login">ログイン</a></div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Subox. All rights reserved.</div></footer>
+<script>
+var L='ja',MO=false,SORT=false,EN={"読み込み中": "Loading", "ダークとライトを切り替える": "Switch between dark and light", "機能": "Features", "AI分析": "AI Insights", "使い方": "How it works", "よくある質問": "FAQ", "お問い合わせ": "Contact", "ログイン": "Log in", "サブスクの料金と更新日を、まとめてかんたん管理。": "Manage subscription costs and renewal dates in one place.", "Netflix・Spotifyなどのサブスクリプションを一元管理。払いすぎ・使い忘れの見直しもサポートします。": "Keep Netflix, Spotify and all your subscriptions in one place, and review overpaying and unused services.", "無料ではじめる": "Get started free", "ゲストとして試す": "Try as guest", "登録不要のゲストモードあり。クレジットカード登録も不要です。": "Guest mode needs no sign-up, and no credit card is required.", "Suboxのホーム画面のイメージ": "Image of the Subox home screen", "月々の支払い": "Monthly spending", "年間 ¥65,640": "Yearly ¥65,640", "やめたら、いくら浮く？": "How much would you save by quitting?", "チェックを外して試せます（料金は表示例です）": "Uncheck to try it out (prices are examples)", "サービス名": "Service name", "月額（円）": "Monthly price (¥)", "追加": "Add", "年間の支払い": "Yearly spending", "年間で浮く金額": "Yearly savings", "チェックを外すと、10年分の節約額も表示します。": "Uncheck a service to see your 10-year savings.", "節約できた額が、積み上がる": "Watch your savings add up", "解約・停止したサービスは、請求日を過ぎるたびに節約額として累計します。やめた効果を金額で確認できます。": "Cancelled or paused services add to your savings each time a billing date passes, so you can see the effect in yen.", "1年分を、1枚のレポートに": "A year in one report", "分析の内容と今後12ヶ月の支払い見通しを、A4 1枚のPDFにまとめて書き出せます。": "Export your analysis and a 12-month payment outlook as a single A4 PDF.", "画面をのぞいてみる": "Take a look inside", "分析の画面イメージ": "Analysis screen image", "ヘルススコア": "Health score", "/ 100点": "/ 100 pts", "分析": "Analysis", "カレンダーの画面イメージ": "Calendar screen image", "支払いカレンダー": "Payment calendar", "次の支払い": "Next payment", "カレンダー": "Calendar", "通知の画面イメージ": "Notifications screen image", "お知らせ": "Notices", "Netflixの更新": "Netflix renews", "4日後": "in 4 days", "Spotifyの更新": "Spotify renews", "11日後": "in 11 days", "解約タスク": "Cancellation task", "期限間近": "Due soon", "通知": "Notifications", "払いすぎと使い忘れを、AIが見つけて教えてくれる。": "AI spots overpaying and forgotten subscriptions for you.", "低利用サービスやカテゴリの重複、価格差などから、管理の健全度を100点満点でスコア化します。": "Scores how well your subscriptions are managed out of 100, based on low-use services, overlapping categories and price gaps.", "節約ポテンシャル": "Savings potential", "使っていないサービスや重複契約から、月あたりの見直し余地を金額で示します。": "Shows how much you could trim each month from unused or duplicate services.", "改善提案": "Suggestions", "次に取るべきアクションを、具体的なカードで提案します。": "Proposes your next steps as concrete cards.", "サブスク管理に必要な機能を、ひとつに。": "Everything you need to manage subscriptions, in one place.", "ホーム": "Home", "登録サービスの一覧、今月の支払い状況、次回更新日をひと目で確認できます。": "See your services, this month's payments and next renewal dates at a glance.", "自動検出": "Auto-detect", "明細ファイル・画像をAIが解析するか、人気サービスから選ぶだけでまとめて登録できます。": "Let AI analyze statements or images, or just pick popular services to add many at once.", "更新日が近いサブスクや、価格改定、タスクの期限が近づくとお知らせします。": "Get notified when renewals, price changes or task deadlines approach.", "履歴": "History", "支払履歴と解約履歴を分けて記録。今月・今年・累計の支払額や、解約で削減できた月額もひと目で確認できます。": "Payment and cancellation histories are kept separately, with monthly, yearly and total spending and the monthly cost saved by cancelling.", "支払い日をカレンダー形式で確認。日付ごとの予定もあわせて管理できます。": "View payment dates on a calendar and manage plans for each day.", "タスク管理": "Tasks", "解約手続きなどの「やること」を期限付きで登録し、チェックして完了にできます。": "Add to-dos such as cancellations with deadlines, and tick them off when done.", "メモ帳": "Notes", "解約手順やちょっとしたメモを、サービスごとに自由に書き留めておけます。": "Jot down cancellation steps and other notes for each service.", "電卓": "Calculator", "割り勘や月額・年額の換算などを、アプリを離れずにその場で計算できます。": "Split bills or convert monthly and yearly amounts without leaving the app.", "多通貨対応": "Multi-currency", "為替レートを自動取得し、海外サービスの料金も円換算で一覧表示します。": "Exchange rates are fetched automatically, so overseas services also show in yen.", "バックアップ": "Backup", "登録データをJSONで書き出し・復元。機種変更のときも安心です。": "Export and restore your data as JSON, handy when you switch devices.", "分析グラフ": "Analytics charts", "月別の支払額推移やカテゴリ別の内訳、コスト上位のサービスをグラフでひと目に。": "See monthly trends, category breakdowns and top-cost services in charts.", "アプリとしてインストール": "Install as an app", "ホーム画面に追加すれば、ブラウザを開かずアイコンをタップするだけで起動できます。": "Add it to your home screen and launch it with one tap, no browser needed.", "3ステップではじめる": "Start in 3 steps", "サブスクを登録": "Add your subscriptions", "「＋追加」で手入力するか、「自動検出」で明細アップロードや人気サービスからまとめて登録します。": "Enter them by hand with “+ Add”, or add many at once via “Auto-detect” with statement uploads or popular services.", "更新日をお知らせ": "Get renewal reminders", "更新日が近づくと「通知」ページと（許可すればブラウザ通知でも）お知らせします。": "You'll be notified on the Notifications page (and by browser notification, if allowed) as renewals approach.", "支出を分析": "Analyze spending", "「分析」で月別の推移やカテゴリ別の内訳を確認し、無駄な支出を見直せます。": "Use “Analysis” to review monthly trends and category breakdowns and cut waste.", "ゲストモードとデモモードの違いは？": "What's the difference between Guest mode and Demo mode?", "ゲストモードは登録不要ですぐに使い始められ、データはこの端末にのみ保存されます。デモモードはサンプルデータで機能を試せるモードで、変更は保存されますが公開はされません。": "Guest mode needs no sign-up and starts instantly, with data stored only on this device. Demo mode lets you try features with sample data; changes are saved but never made public.", "価格改定の通知はどう機能しますか？": "How do price-change notifications work?", "登録中のサービスで公式価格が変わったことを検出すると通知でお知らせします。設定の「価格改定を自動更新」をオンにすると、確認なしで登録価格が自動的に最新価格へ反映されます。オフの場合は通知から内容を確認してから反映するか選べます。": "When an official price change is detected for a registered service, you'll be notified. Turn on “Auto-update price changes” in Settings to apply the latest price without confirmation; when off, you can review it from the notification first.", "バックアップと復元はどう使いますか？": "How do I back up and restore?", "設定の「バックアップをダウンロード」で、登録中のデータをJSONファイルとして書き出せます。機種変更時などは「バックアップから復元」で以前のJSONファイルを読み込むと元に戻せます。": "Use “Download backup” in Settings to export your data as a JSON file. When switching devices, load that file with “Restore from backup” to get it back.", "海外サービスの料金はどう円換算されますか？": "How are overseas prices converted to yen?", "円以外の通貨で登録したサブスクは、設定の為替レートを使って円換算されます。レートは自動取得されますが、手入力した値がある場合はそちらが優先されます。": "Subscriptions in other currencies are converted to yen using the exchange rate in Settings. Rates are fetched automatically, but any value you enter manually takes priority.", "サービスを一時停止したい場合は？": "How do I pause a service?", "ホームのサービスカード内にあるスイッチで「有効／停止中」を切り替えられます。停止中のサービスは合計金額の計算から除外されます。": "Use the switch on the service card on Home to toggle Active/Paused. Paused services are excluded from totals.", "不具合のご報告や機能のご要望などは、メールで承っています。": "Bug reports and feature requests are welcome by email.", "今日からサブスクの管理をはじめよう": "Start managing your subscriptions today", "ページの上へ戻る": "Back to top", "利用は無料ですか？": "Is it free to use?", "無料ではじめられます。ゲストモードなら登録不要で、クレジットカードの登録も必要ありません。": "You can start for free. Guest mode needs no sign-up, and no credit card is required.", "どんなサブスクを管理できますか？": "Which subscriptions can I manage?", "Netflixなどの動画配信、Spotifyなどの音楽配信、ChatGPT Plusのようなサービスをはじめ、人気サービスから選ぶか手入力で登録でき、料金と更新日をまとめて管理できます。": "You can add video and music streaming such as Netflix and Spotify, or services like ChatGPT Plus, by picking popular services or entering them by hand, and manage their prices and renewal dates together.", "スマホでも使えますか？": "Can I use it on my phone?", "ブラウザで使えるほか、ホーム画面に追加すればアプリのようにアイコンをタップするだけで起動できます。": "It works in the browser, and if you add it to your home screen you can launch it like an app with one tap."},T0=document.title,
+COL=['#0071e3','#30b0c7','#34c759','#ff9f0a','#af52de','#ff375f'],
+demo=document.querySelector('.demo'),f=document.getElementById('add'),share=document.getElementById('share'),boxes=[];
+function tx(a,b){return L==='en'?b:a}
+function yen(n){return '¥'+n.toLocaleString()}
+function reg(l){var c=l.querySelector('input'),k=boxes.length,col=COL[k%COL.length],s=document.createElement('span');
+s.style.background=col;l.style.setProperty('--c',col);share.appendChild(s);l.seg=s;c.dataset.o=k;boxes.push(c);c.addEventListener('change',render)}
+function addRow(n,p){var l=document.createElement('label'),c=document.createElement('input'),a=document.createElement('span'),b=document.createElement('span');
+c.type='checkbox';c.checked=true;c.dataset.p=p;a.textContent=n;l.append(c,a,b);f.before(l);reg(l);render()}
+function render(){var P=0,V=0,k=MO?1:12;
+boxes.forEach(function(b){var x=+b.dataset.p,l=b.parentNode;
+l.children[2].textContent=yen(x*k)+' / '+(MO?tx('月','mo'):tx('年','yr'));
+if(b.checked)P+=x;else V+=x;l.seg.style.flexGrow=b.checked?x:0;l.seg.title=l.children[1].textContent+' '+yen(x)});
+boxes.slice().sort(function(a,b){return SORT?(b.dataset.p-a.dataset.p||a.dataset.o-b.dataset.o):a.dataset.o-b.dataset.o}).forEach(function(b){f.before(b.parentNode)});
+document.getElementById('pl').textContent=MO?tx('月々の支払い','Monthly spending'):tx('年間の支払い','Yearly spending');
+document.getElementById('sl').textContent=MO?tx('月で浮く金額','Monthly savings'):tx('年間で浮く金額','Yearly savings');
+count('pay',P*k);count('save',V*k);
+document.getElementById('ten').textContent=V?tx('10年続けると '+yen(V*120)+' の節約になります。','Over 10 years, that is '+yen(V*120)+' saved.'):tx('チェックを外すと、10年分の節約額も表示します。','Uncheck a service to see your 10-year savings.');
+document.getElementById('mo').textContent=tx('月額','Monthly');document.getElementById('yr').textContent=tx('年額','Yearly');document.getElementById('so').textContent=tx('高い順に並べ替え','Sort by price');
+document.getElementById('mo').setAttribute('aria-pressed',MO);document.getElementById('yr').setAttribute('aria-pressed',!MO);document.getElementById('so').setAttribute('aria-pressed',SORT)}
+function count(id,to){var el=document.getElementById(id),from=+el.textContent.replace(/\D/g,''),t0;
+cancelAnimationFrame(el._r);if(matchMedia('(prefers-reduced-motion:reduce)').matches){el.textContent='¥'+to.toLocaleString();return}
+el._r=requestAnimationFrame(function step(t){t0=t0||t;var k=Math.min(1,(t-t0)/500);el.textContent='¥'+Math.round(from+(to-from)*k).toLocaleString();if(k<1)el._r=requestAnimationFrame(step)})}
+function setLang(l){L=l;document.documentElement.lang=l;
+var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n,en=l==='en';
+while(n=w.nextNode()){if(n.parentNode.closest('script,style,svg,[data-d]'))continue;
+var k=n._j||n.nodeValue.trim();if(EN[k]){n._j=k;n.nodeValue=n.nodeValue.replace(n.nodeValue.trim(),en?EN[k]:k)}}
+['aria-label','placeholder'].forEach(function(a){document.querySelectorAll('['+a+']').forEach(function(e){var o=e['_'+a]||e.getAttribute(a);if(EN[o]){e['_'+a]=o;e.setAttribute(a,en?EN[o]:o)}})});
+document.title=en?'Subox — Free Subscription Manager | Track costs and renewal dates':T0;
+document.getElementById('lang').textContent=en?'JA':'EN';render()}
+demo.querySelectorAll('label').forEach(reg);
+document.getElementById('mo').onclick=function(){MO=true;render()};document.getElementById('yr').onclick=function(){MO=false;render()};
+document.getElementById('so').onclick=function(){SORT=!SORT;render()};
+document.getElementById('lang').onclick=function(){var l=L==='ja'?'en':'ja';setLang(l);try{localStorage.setItem('subox_lang',l)}catch(e){}};
+var sv;try{sv=localStorage.getItem('subox_lang')}catch(e){}
+if(sv==='en')setLang('en');else render();
+</script>
+<script>
+(function(){
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var io=new IntersectionObserver(function(es){var i=0;es.forEach(function(e){if(!e.isIntersecting)return;
+e.target.style.transitionDelay=(i++*80)+'ms';e.target.classList.add('in');io.unobserve(e.target)})},{threshold:.12});
+document.querySelectorAll('main section h2,.two>div,dl div,ol li,details').forEach(function(el){
+if(el.closest('.two')&&el.tagName==='H2')return;el.classList.add('rv');io.observe(el)});
+var sh=document.querySelector('.shots');
+if(sh){sh.classList.add('arm');var sc=sh.querySelector('strong');
+new IntersectionObserver(function(es,o){if(!es[0].isIntersecting)return;o.disconnect();
+sh.classList.add('play');
+if(sc){var to=+sc.textContent,t0;sc.textContent='0';requestAnimationFrame(function st(t){t0=t0||t;var k=Math.min(1,(t-t0-300)/900);if(k>0)sc.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(st)})}
+},{threshold:.3}).observe(sh)}
+})();
+</script>
+<script>
+(function(){var l=document.getElementById('loader'),h=document.querySelector('.hero');
+var a=h.getAnimations?h.getAnimations({subtree:true}):[];a.forEach(function(x){x.pause()});
+var done=false;function hide(){if(done)return;done=true;l.classList.add('done');a.forEach(function(x){x.play()})}
+hide()})();
+</script>
+<button type="button" id="top" class="tbtn" aria-label="ページの上へ戻る">↑</button>
+<script>
+(function(){
+var d=document.documentElement;
+f.addEventListener('submit',function(e){e.preventDefault();
+var n=document.getElementById('an').value.trim(),p=Math.round(+document.getElementById('ap').value);if(!n||!(p>0))return;
+addRow(n,p);f.reset()});
+document.getElementById('theme').addEventListener('click',function(){
+var dark=d.dataset.theme?d.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+d.dataset.theme=dark?'light':'dark';try{localStorage.setItem('subox_theme',d.dataset.theme)}catch(e){}});
+var top=document.getElementById('top'),links=[].slice.call(document.querySelectorAll('nav a[href^="#"]'));
+top.addEventListener('click',function(){scrollTo({top:0})});
+function onScroll(){top.classList.toggle('show',scrollY>600);var cur;
+links.forEach(function(a){var t=document.querySelector(a.hash);if(t&&t.getBoundingClientRect().top<innerHeight/3)cur=a});
+links.forEach(function(a){a.classList.toggle('now',a===cur)})}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+</body>
+</html>
